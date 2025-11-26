@@ -1,0 +1,222 @@
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================================
+# VIRTUAL ENVIRONMENTS
+# ============================================================================
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Conda environments
+.conda/
+conda-meta/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ============================================================================
+# IDEs AND EDITORS
+# ============================================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================================================
+# OPERATING SYSTEM FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================================================================
+# AI/ML SPECIFIC
+# ============================================================================
+
+# Model files (large binary files)
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Data files (should be synthetic only, but exclude large datasets)
+*.csv
+*.json
+*.parquet
+*.feather
+data/
+datasets/
+*.npy
+*.npz
+
+# Logs and outputs
+logs/
+outputs/
+*.log
+
+# TensorBoard logs
+logs/
+runs/
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# ============================================================================
+# ASSIGNMENT-SPECIFIC
+# ============================================================================
+
+# Large PDF files (keep source markdown)
+*.pdf
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Generated reports (keep source)
+*.html
+*.docx
+*.pptx
+
+# ============================================================================
+# GENERIC
+# ============================================================================
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Lock files (keep requirements.txt but exclude others)
+# Pipfile.lock
+# poetry.lock
+# package-lock.json
+
+# Environment variables
+# My custom virtual environment
+ai_workflow_env/
+# Common virtual environment names
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Local configuration
+config.local.py
+settings.local.py
+
+# API keys and secrets
+secrets.json
+secrets.yaml
+*.key
+*.pem
+*.cert
